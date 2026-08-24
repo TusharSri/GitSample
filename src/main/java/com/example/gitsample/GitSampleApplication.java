@@ -10,4 +10,11 @@ public class GitSampleApplication {
         SpringApplication.run(GitSampleApplication.class, args);
     }
 
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    public int subtract(int a, int b) {
+        return a - b;
+    }
 }
